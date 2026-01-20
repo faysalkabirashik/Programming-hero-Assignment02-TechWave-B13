@@ -1,0 +1,47 @@
+/* ############## Responsive Navbar Fix @Faysal ##########------------ */
+
+/* Mobile Menu for Tablets & Mobile (Below 992px) */
+@media screen and (max-width: 992px) {
+
+    .nav-links, 
+    .nav-btn-container {
+        display: none;
+    }
+
+    .hamburger-menu {
+        display: block;
+        cursor: pointer;
+        padding: 5px;
+    }
+
+    #menu-toggle:checked ~ .nav-links {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 70px;
+        right: 20px; /* Aligned slightly right */
+        background-color: var(--card-bg);
+        width: 200px;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+        z-index: 1000;
+        gap: 15px;
+        text-align: center;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    #menu-toggle:checked ~ .nav-links li a {
+        display: block;
+        color: var(--text-white);
+        font-size: 16px;
+        padding: 5px 0;
+    }
+}
+
+/* Optional*/
+@media screen and (max-width: 576px) {
+    .container {
+        width: 90%;
+    }
+}

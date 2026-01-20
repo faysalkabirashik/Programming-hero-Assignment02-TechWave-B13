@@ -1,0 +1,44 @@
+/* ############## Section @Faysal ##########------------ */
+/* #update: Basic Reset and Variables */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-bg: #15002C; 
+    --text-white: #FFFFFF;
+    --text-gray: #E0E0E0;
+    --accent-gradient: linear-gradient(90deg, #FF4D97 0%, #FF8A5B 100%); /* Button Gradient */
+    --card-bg: #22093F; /* Slightly lighter purple for cards */
+}
+
+body {
+    background-color: var(--primary-bg);
+    color: var(--text-white);
+}
+
+.font-manrope {
+    font-family: 'Manrope', sans-serif;
+}
+
+.container {
+    width: 85%;
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+.btn-primary {
+    background: var(--accent-gradient);
+    padding: 12px 30px;
+    border-radius: 50px;
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    display: inline-block;
+}

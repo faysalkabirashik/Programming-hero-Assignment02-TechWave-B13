@@ -1,0 +1,117 @@
+/* ############## Section @Faysal ##########------------ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-bg: #15002C; /* Dark Deep Purple Background */
+    --text-white: #FFFFFF;
+    --text-gray: #E0E0E0;
+    --accent-gradient: linear-gradient(90deg, #FF4D97 0%, #FF8A5B 100%); /* Button Gradient */
+    --card-bg: #22093F; /* Slightly lighter purple for cards */
+}
+
+body {
+    background-color: var(--primary-bg);
+    color: var(--text-white);
+}
+
+.font-manrope {
+    font-family: 'Manrope', sans-serif;
+}
+
+.container {
+    width: 85%;
+    max-width: 1320px;
+    margin: 0 auto;
+}
+
+.btn-primary {
+    background: var(--accent-gradient);
+    padding: 12px 30px;
+    border-radius: 50px;
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05); 
+    box-shadow: 0px 0px 15px rgba(255, 77, 151, 0.6);
+}
+
+.hide-desktop {
+    display: none;
+}
+
+
+/* ############## Navbar Styles @Faysal ##########------------ */
+
+header.header-section {
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Subtle border as requested */
+}
+
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    flex-wrap: nowrap; /* Prevents awkward wrapping */
+}
+
+
+.logo {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--text-white);
+}
+
+
+.gradient-text {
+    background: var(--accent-gradient);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: var(--text-gray);
+    font-size: 16px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+    color: #FF4D97; /* Pink hover effect */
+}
+
+.btn-icon {
+    width: 20px;
+    vertical-align: middle;
+    margin-left: 8px;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+/* ################################### */
+
+
+
