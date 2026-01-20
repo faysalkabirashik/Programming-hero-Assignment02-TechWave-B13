@@ -45,3 +45,48 @@
         width: 90%;
     }
 }
+
+/* ############## Banner Responsive @Faysal ##########------------ */
+
+@media screen and (max-width: 768px) {
+    .banner-title {
+        font-size: 42px;
+    }
+    
+    .hero-image-wrapper {
+        width: 180px;
+        height: 180px;
+    }
+    
+    .banner-buttons {
+        gap: 15px;
+    }
+    
+    .btn-base {
+        padding: 12px 25px; 
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .banner-title {
+        font-size: 32px;
+    }
+
+    .banner-desc {
+        font-size: 16px;
+        width: 100%;
+        margin-bottom: 30px;
+    }
+
+    .banner-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .btn-base {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+

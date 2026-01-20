@@ -7,11 +7,14 @@
 }
 
 :root {
-    --primary-bg: #15002C; /* Dark Deep Purple Background */
+    --primary-bg: #15002C;
+    /* Dark Deep Purple Background */
     --text-white: #FFFFFF;
     --text-gray: #E0E0E0;
-    --accent-gradient: linear-gradient(90deg, #FF4D97 0%, #FF8A5B 100%); /* Button Gradient */
-    --card-bg: #22093F; /* Slightly lighter purple for cards */
+    --accent-gradient: linear-gradient(90deg, #FF4D97 0%, #FF8A5B 100%);
+    /* Button Gradient */
+    --card-bg: #22093F;
+    /* Slightly lighter purple for cards */
 }
 
 body {
@@ -43,7 +46,7 @@ body {
 }
 
 .btn-primary:hover {
-    transform: scale(1.05); 
+    transform: scale(1.05);
     box-shadow: 0px 0px 15px rgba(255, 77, 151, 0.6);
 }
 
@@ -56,7 +59,8 @@ body {
 
 header.header-section {
     padding: 20px 0;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1); /* Subtle border as requested */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    /* Subtle border as requested */
 }
 
 
@@ -65,7 +69,8 @@ nav {
     justify-content: space-between;
     align-items: center;
     position: relative;
-    flex-wrap: nowrap; /* Prevents awkward wrapping */
+    flex-wrap: nowrap;
+    /* Prevents awkward wrapping */
 }
 
 
@@ -98,7 +103,8 @@ nav {
 }
 
 .nav-links li a:hover {
-    color: #FF4D97; /* Pink hover effect */
+    color: #FF4D97;
+    /* Pink hover effect */
 }
 
 .btn-icon {
@@ -111,7 +117,137 @@ nav {
     display: none;
 }
 
-/* ################################### */
+/* ############## Banner Styles @Faysal ##########------------ */
 
+.banner-section {
+    background-image: url('../assets/hero-bg.png');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    padding: 80px 0;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
+.banner-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
 
+/* --- Hero Image & Badge --- */
+.hero-image-wrapper {
+    position: relative;
+    width: 220px;
+    height: 220px;
+    margin-bottom: 25px;
+}
+
+.hero-circle {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.hero-mic {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 45%;
+}
+
+/* Badge: Green #00FF88 */
+.badge-new {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #00FF88;
+    color: #1A0B2E;
+    font-size: 14px;
+    font-weight: 800;
+    padding: 5px 12px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 255, 136, 0.4);
+}
+
+/* --- Typography --- */
+.banner-title {
+    font-size: 64px;
+    font-weight: 800;
+    color: var(--text-white);
+    margin-bottom: 15px;
+    line-height: 1.1;
+}
+
+.banner-desc {
+    font-size: 18px;
+    color: var(--text-gray);
+    max-width: 600px;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+/* --- Button Styles --- */
+.banner-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Base style shared by both buttons */
+.btn-base {
+    padding: 14px 32px;
+    border-radius: 50px;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    transition: all 0.3s ease;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.btn-base:hover {
+    transform: scale(1.05);
+}
+
+/* Spotify Button: Strong Gradient (No Border) */
+.btn-gradient {
+    background: linear-gradient(90deg, #FF4D97 0%, #FF8A5B 100%);
+    color: white;
+    border: none;
+    box-shadow: 0 4px 15px rgba(255, 77, 151, 0.4);
+}
+
+/* #update: Subscribe Button - Outline Green */
+.btn-green {
+    background-color: transparent;
+    /* Transparent Default */
+    color: #00FF88;
+    /* Green Text */
+    border: 2px solid #00FF88;
+    /* Green Border */
+}
+
+/* Hover Effect: Fills with Green */
+.btn-green:hover {
+    background-color: #00FF88;
+    /* Filled Background */
+    color: #1A0B2E;
+    /* Dark Text */
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.6);
+    /* Glow */
+}
+
+.btn-icon-left {
+    margin-right: 10px;
+    font-size: 1.2em;
+}
+
+/* ##########################
+
+################# */
